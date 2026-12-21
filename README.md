@@ -62,15 +62,14 @@ public class Ariadna {
     String[] frameworks = {
         "Spring Boot",
         "Laravel",
-        "Node.js + Express",
+        "Node.js",
         "React"
     };
 
     String[] basesDeDatos = {
         "MySQL",
         "PostgreSQL",
-        "MongoDB",
-        "Redis"
+        "MongoDB"
     };
 
     String[] apisYArquitectura = {
@@ -86,14 +85,10 @@ public class Ariadna {
         "GitHub",
         "GitHub Actions (CI/CD)",
         "Docker",
-        "Maven",
-        "Postman",
         "Linux"
     };
 
-    String[] calidad = {
-        "Testing con JUnit",
-        "Documentación de APIs (Swagger / OpenAPI)",
+    String[] metodologias = {
         "Metodologías ágiles (Scrum)"
     };
 
@@ -152,54 +147,47 @@ rigor metodológico y capacidad para resolver problemas bajo presión.
 #### Frameworks y librerías
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,laravel,nodejs,express,react" height="55" alt="Spring Boot, Laravel, Node.js, Express y React"/>
+  <img src="https://skillicons.dev/icons?i=spring,laravel,nodejs,react" height="55" alt="Spring Boot, Laravel, Node.js y React"/>
 </p>
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 
 #### Bases de datos
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" height="55" alt="MySQL, PostgreSQL, MongoDB y Redis"/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" height="55" alt="MySQL, PostgreSQL y MongoDB"/>
 </p>
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 
 #### Desarrollo web
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap" height="55" alt="HTML5, CSS3, Tailwind y Bootstrap"/>
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind" height="55" alt="HTML5, CSS3 y Tailwind"/>
 </p>
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 
-#### DevOps, testing y herramientas
+#### DevOps y herramientas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,maven,postman,linux,vscode,idea" height="55" alt="Git, GitHub, GitHub Actions, Docker, Maven, Postman, Linux, VS Code e IntelliJ"/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,vscode,idea" height="55" alt="Git, GitHub, GitHub Actions, Docker, Linux, VS Code e IntelliJ"/>
 </p>
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 <p align="center">
@@ -214,14 +202,13 @@ rigor metodológico y capacidad para resolver problemas bajo presión.
 graph LR
     A["Desarrollo Backend"] --> B["Java + Spring Boot"]
     A --> C["PHP + Laravel"]
-    A --> D["Node.js + Express"]
+    A --> D["Node.js"]
     A --> N["APIs REST + JWT"]
 
     O["Datos"] --> P["SQL: MySQL / PostgreSQL"]
-    O --> Q["NoSQL: MongoDB / Redis"]
+    O --> Q["NoSQL: MongoDB"]
 
-    R["Frontend y calidad"] --> S["HTML5 / CSS3 / React"]
-    R --> T["Testing con JUnit"]
+    R["Frontend y DevOps"] --> S["HTML5 / CSS3 / React"]
     R --> U["Git + Docker + CI/CD"]
 
     E["Perfil Científico"] --> F["Pensamiento analítico"]
@@ -269,7 +256,7 @@ graph LR
       <br><br>
       Java · Spring Boot<br>
       PHP · Laravel<br>
-      Node.js · Express
+      Node.js
     </td>
     <td align="center" width="25%">
       <img src="https://api.iconify.design/mdi/database.svg?color=%2347A248" width="48" height="48" alt="Bases de datos"/>
@@ -277,7 +264,7 @@ graph LR
       <strong>Bases de datos</strong>
       <br><br>
       MySQL · PostgreSQL<br>
-      MongoDB · Redis<br>
+      MongoDB<br>
       Modelado de datos
     </td>
     <td align="center" width="25%">
@@ -292,10 +279,10 @@ graph LR
     <td align="center" width="25%">
       <img src="https://api.iconify.design/mdi/source-branch.svg?color=%23E3B341" width="48" height="48" alt="DevOps"/>
       <br><br>
-      <strong>DevOps y calidad</strong>
+      <strong>DevOps</strong>
       <br><br>
       Git · GitHub Actions<br>
-      Docker · JUnit<br>
+      Docker<br>
       Trabajo colaborativo
     </td>
   </tr>
